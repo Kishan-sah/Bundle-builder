@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Bundle Builder - Create Your Perfect Tech Bundle</title>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-content">
+            <h1>Bundle Builder</h1>
+            <p>Select 3 or more products to unlock 30% discount</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <main class="product-grid" id="productGrid">
+            <!-- Products will be dynamically loaded here -->
+        </main>
+
+        <aside class="bundle-sidebar">
+            <h2>Create a Bundle</h2>
+            <h6> Add at <strong> least 3 </strong> products and <strong> Save 30% </strong></h6>
+            <div class="progress-container">
+                <div class="progress-text">Progress: <span id="progressText">0/3</span></div>
+                <div id="progressBar">
+                    <div></div>
+                </div>
+            </div>
+            <div id="selectedItems"></div>
+            <div class="totals">
+                <p>Subtotal: <span id="subtotal">$0</span></p>
+                <p id="discountLabel" style="display: none;">Discount (30%): <span id="discount">$0</span></p>
+                <p>Total: <span id="total">$0</span></p>
+            </div>
+            <button id="addToCartBtn" disabled> Add 3 items to Cart </button>
+        </aside>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
